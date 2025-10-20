@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Елубай Ақерке – Жеке сайты</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #a3c9f9, #e4d7ff);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #6c63ff;
+            color: white;
+            text-align: center;
+            padding: 50px 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            animation: fadeInDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+        }
+
+        nav {
+            background-color: #574bff;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            animation: fadeInUp 1.2s ease;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 550px;
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        h2 {
+            color: #6c63ff;
+            border-left: 5px solid #6c63ff;
+            padding-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style-type: "✨ ";
+            padding-left: 20px;
+        }
+
+        ul li {
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #6c63ff;
+            color: white;
+            margin-top: auto;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #6c63ff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #574bff;
+            transform: translateY(-3px);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2em; }
+            main { margin: 20px; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Елубай Ақерке</h1>
+        <p>ALT университеті – 1 курс студенті</p>
+    </header>
+
+    <nav>
+        <a href="#about">Мен туралы</a>
+        <a href="#interests">Қызығушылықтар</a>
+        <a href="#dream">Арманым</a>
+        <a href="#nature">Табиғат</a>
+        <a href="#contact">Байланыс</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Мен туралы</h2>
+            <p>Сәлем! Менің атым <strong>Елубай Ақерке</strong>. Мен 17 жастамын және Алматы қаласында тұрамын.</p>
+            <p>Қазіргі таңда <strong>ALT университетінде</strong> 1 курста оқимын. Мен жаңа нәрсе үйренгенді және өзімді дамытқанды жақсы көремін 🌸</p>
+        </section>
+
+        <section id="interests">
+            <h2>Қызығушылықтарым</h2>
+            <ul>
+                <li>Табиғатта серуендеу және әдемі пейзаждарды тамашалау 🌿</li>
+                <li>Фотосурет түсіру және дизайнмен айналысу 📸</li>
+                <li>Кітап оқу және жаңа тілдер үйрену 📚</li>
+                <li>Жаңа технологиялар мен бағдарламалауға қызығу 💻</li>
+            </ul>
+        </section>
+
+        <section id="dream">
+            <h2>Арманым</h2>
+            <p>Менің арманым — өз мамандығымды жақсы меңгеріп, заманауи технология саласында табысты маман болу.  
+            Болашақта өзімнің шағын IT жобаларымды жасап, адамдарға пайдалы сайттар мен қосымшалар ұсынғым келеді 🚀</p>
+        </section>
+
+        <section id="nature">
+            <h2>Табиғаттың сұлулығы</h2>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Табиғат суреті">
+        </section>
+
+        <section id="contact">
+            <h2>Байланыс</h2>
+            <p>Егер менімен хабарласқың келсе, төмендегі батырманы бас:</p>
+            <a href="mailto:example@gmail.com" class="btn">Хабарласу ✉️</a>
+        </section>
+    </main>
+
+   
+</body>
+</html>
